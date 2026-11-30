@@ -1,0 +1,15 @@
+@prefix ext: <https://ejemplo.org/catalogo-prueba#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ext:Portal2 a ext:Game ;
+    rdfs:comment "Registro de prueba derivado explícitamente del mismo videojuego local Portal 2, no de una coincidencia de nombre." ;
+    ext:gameTitle "Portal 2" .
+
+ext:gameTitle a owl:DatatypeProperty ;
+    rdfs:domain ext:Game ;
+    rdfs:range xsd:string .
+
+ext:Game a owl:Class .
+

@@ -1,0 +1,18 @@
+Triples cargados: 186
+
+Consulta 1: videojuegos, desarrollador, género y plataforma
+Dota 2 | Valve | MOBA | PC
+Minecraft | Mojang Studios | Sandbox | PC
+Portal 2 | Valve | Puzles | PC
+Stardew Valley | ConcernedApe | Simulación | PC
+The Witcher 3: Wild Hunt | CD Projekt Red | RPG | PC
+The Witcher 3: Wild Hunt | CD Projekt Red | RPG | PlayStation 4
+
+Consulta 2: identidad y título externo
+Portal 2 | Portal 2
+
+Manipulación temporal del grafo:
+Triple agregado: PRUEBA-001
+Triple eliminado. Datos originales intactos.
+Videojuegos: 5
+Pruebas correctas.
