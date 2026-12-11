@@ -2,8 +2,7 @@
 
 **Curso:** Web Semántica y Ontologías · Universidad La Salle · Semestre 2026-2
 **Docente:** Josue Miguel Flores Parra
-**Integrantes:** _Saya Ramos Arnold Daniel, Panta Huaracha Enyelbert Anderson, Vizarreta Checya Carlos Adrian
-_
+**Integrantes:** Saya Ramos Arnold Daniel, Panta Huaracha Enyelbert Anderson, Vizarreta Checya Carlos Adrian
 
 > Repositorio exclusivo del **examen final**. Integra y corrige el trabajo de los avances, desarrollados en:
 > **https://github.com/vizarreta/catalogo-semantico-videojuegos** (repositorio de avances).
