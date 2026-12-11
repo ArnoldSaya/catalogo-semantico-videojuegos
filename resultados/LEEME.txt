@@ -1,0 +1,2 @@
+Salida real de `python consola.py --todo`.
+integracion_wikidata.txt y 07_*.txt se generan al ejecutar con conexión a Internet (consulta en vivo a Wikidata).

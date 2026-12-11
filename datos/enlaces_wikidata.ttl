@@ -1,0 +1,120 @@
+# Archivo GENERADO por la aplicación a partir de Wikidata.
+# owl:sameAs se crea solo cuando el Steam App ID local coincide con wdt:P1733.
+@prefix ex: <https://ejemplo.org/videojuegos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdx: <https://ejemplo.org/wikidata-importado#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CDProjektRed owl:sameAs wd:Q1172164 .
+
+ex:Celeste owl:sameAs wd:Q28451532 .
+
+ex:ConcernedApe owl:sameAs wd:Q137650268 .
+
+ex:Cyberpunk2077 owl:sameAs wd:Q3182559 .
+
+ex:Dota2 owl:sameAs wd:Q771541 .
+
+ex:HalfLife2 owl:sameAs wd:Q193581 .
+
+ex:Portal1 owl:sameAs wd:Q274897 .
+
+ex:ReLogic owl:sameAs wd:Q20747389 .
+
+ex:StardewValley owl:sameAs wd:Q23013817 .
+
+ex:Terraria owl:sameAs wd:Q332697 .
+
+ex:Valve owl:sameAs wd:Q193559 .
+
+ex:Witcher3 owl:sameAs wd:Q4267401 .
+
+wd:Q193581 rdfs:label "Half-Life 2"@en ;
+    wdx:fechaPublicacion "2004-11-16"^^xsd:date ;
+    wdx:genero "disparos en primera persona"@es,
+        "videojuego de ciencia ficción"@es,
+        "videojuego posapocalíptico"@es ;
+    wdx:numeroPlataformas 1 ;
+    wdx:plataforma "PlayStation 3"@es ;
+    wdx:sitioWeb <https://www.half-life.com/en/halflife2> .
+
+wd:Q23013817 rdfs:label "Stardew Valley"@en ;
+    wdx:fechaPublicacion "2016-02-26"^^xsd:date ;
+    wdx:numeroPlataformas 14 ;
+    wdx:plataforma "ARM"@es,
+        "Apple TV"@es,
+        "Chrome OS"@es,
+        "New Nintendo 3DS"@es,
+        "Nintendo 3DS"@es,
+        "Nintendo Wii U"@es,
+        "Ouya"@es,
+        "PlayStation 3"@es,
+        "PlayStation 4"@es,
+        "PlayStation Vita"@es,
+        "S"@es,
+        "Windows Phone"@es,
+        "Xbox Series X"@es,
+        "máquina virtual Java"@es ;
+    wdx:sitioWeb <https://www.stardewvalley.net/> .
+
+wd:Q274897 rdfs:label "Portal"@en ;
+    wdx:fechaPublicacion "2007-10-10"^^xsd:date ;
+    wdx:genero "disparos en primera persona"@es,
+        "videojuego de ciencia ficción"@es,
+        "videojuego de lógica"@es ;
+    wdx:numeroPlataformas 1 ;
+    wdx:plataforma "PlayStation 3"@es ;
+    wdx:sitioWeb <http://www.whatistheorangebox.com/> .
+
+wd:Q28451532 rdfs:label "Celeste"@en ;
+    wdx:fechaPublicacion "2018-01-25"^^xsd:date ;
+    wdx:genero "videojuego de plataformas"@es ;
+    wdx:numeroPlataformas 1 ;
+    wdx:plataforma "PlayStation 4"@es ;
+    wdx:sitioWeb <https://www.celestegame.com> .
+
+wd:Q3182559 rdfs:label "Cyberpunk 2077"@en ;
+    wdx:fechaPublicacion "2020-12-10"^^xsd:date ;
+    wdx:genero "videojuego ciberpunk"@es,
+        "videojuego de ciencia ficción"@es,
+        "videojuego de rol de acción"@es ;
+    wdx:numeroPlataformas 3 ;
+    wdx:plataforma "PlayStation 4"@es,
+        "S"@es,
+        "Xbox Series X"@es ;
+    wdx:sitioWeb <https://www.cyberpunk.net> .
+
+wd:Q332697 rdfs:label "Terraria"@en ;
+    wdx:fechaPublicacion "2011-05-17"^^xsd:date ;
+    wdx:genero "acción-aventura"@es,
+        "videojuego de rol"@es,
+        "videojuego sandbox"@es ;
+    wdx:numeroPlataformas 6 ;
+    wdx:plataforma "Nintendo 3DS"@es,
+        "Nintendo Wii U"@es,
+        "PlayStation 3"@es,
+        "PlayStation 4"@es,
+        "PlayStation Vita"@es,
+        "Windows Phone"@es ;
+    wdx:sitioWeb <https://terraria.org/> .
+
+wd:Q4267401 rdfs:label "The Witcher 3: Wild Hunt"@en ;
+    wdx:fechaPublicacion "2015-05-19"^^xsd:date ;
+    wdx:genero "videojuego de fantasía"@es,
+        "videojuego de rol de acción"@es ;
+    wdx:numeroPlataformas 3 ;
+    wdx:plataforma "PlayStation 4"@es,
+        "S"@es,
+        "Xbox Series X"@es ;
+    wdx:sitioWeb <http://www.thewitcher.com> .
+
+wd:Q771541 rdfs:label "Dota 2"@en ;
+    wdx:fechaPublicacion "2013-07-09"^^xsd:date ;
+    wdx:genero "estrategia en tiempo real"@es,
+        "multiplayer online battle arena"@es,
+        "videojuego de acción"@es ;
+    wdx:numeroPlataformas 0 ;
+    wdx:sitioWeb <http://www.dota2.com> .
+

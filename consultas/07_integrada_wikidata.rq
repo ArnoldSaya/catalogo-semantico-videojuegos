@@ -1,0 +1,19 @@
+# Consulta 7 (integración): datos propios + datos de Wikidata sobre el grafo combinado.
+# Requiere haber ejecutado la integración (genera owl:sameAs y triples wdx:*).
+PREFIX ex:  <https://ejemplo.org/videojuegos#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wdx: <https://ejemplo.org/wikidata-importado#>
+SELECT ?titulo ?wikidata
+       (COUNT(DISTINCT ?platLocal) AS ?plataformasLocales)
+       (SAMPLE(?nPlatWd) AS ?plataformasWikidata)
+       (SAMPLE(?fechaOk) AS ?fechaCoincide)
+WHERE {
+  ?juego a ex:Videojuego ; ex:titulo ?titulo ; owl:sameAs ?wikidata ;
+         ex:disponibleEn ?platLocal .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/entity/"))
+  OPTIONAL { ?wikidata wdx:numeroPlataformas ?nPlatWd . }
+  OPTIONAL { ?juego ex:fechaLanzamiento ?fl . ?wikidata wdx:fechaPublicacion ?fw .
+             BIND(YEAR(?fl) = YEAR(?fw) AS ?fechaOk) }
+}
+GROUP BY ?titulo ?wikidata
+ORDER BY ?titulo

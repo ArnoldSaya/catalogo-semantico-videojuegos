@@ -1,0 +1,8 @@
+# Consulta 6 (CONSTRUCT): deriva un grafo de recomendación ex:similarA entre juegos del mismo género
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+CONSTRUCT { ?a ex:similarA ?b . }
+WHERE {
+  ?a a ex:Videojuego ; ex:perteneceAGenero ?g .
+  ?b a ex:Videojuego ; ex:perteneceAGenero ?g .
+  FILTER(?a != ?b)
+}

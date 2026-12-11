@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-10T23:11:33+00:00",
+  "filas": [
+    {
+      "steam": "220",
+      "item": "http://www.wikidata.org/entity/Q193581",
+      "itemLabel": "Half-Life 2",
+      "fechaPublicacion": "2004-11-16T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q193559^Valve Corporation",
+      "generos": "videojuego posapocalíptico|videojuego de ciencia ficción|disparos en primera persona",
+      "plataformas": "PlayStation 3",
+      "sitioWeb": "https://www.half-life.com/en/halflife2"
+    },
+    {
+      "steam": "400",
+      "item": "http://www.wikidata.org/entity/Q274897",
+      "itemLabel": "Portal",
+      "fechaPublicacion": "2007-10-10T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q193559^Valve Corporation",
+      "generos": "videojuego de ciencia ficción|disparos en primera persona|videojuego de lógica",
+      "plataformas": "PlayStation 3",
+      "sitioWeb": "http://www.whatistheorangebox.com/"
+    },
+    {
+      "steam": "105600",
+      "item": "http://www.wikidata.org/entity/Q332697",
+      "itemLabel": "Terraria",
+      "fechaPublicacion": "2011-05-17T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q2068658^505 Games|http://www.wikidata.org/entity/Q3054268^Engine Software|http://www.wikidata.org/entity/Q20747389^Re-Logic",
+      "generos": "videojuego sandbox|videojuego de rol|acción-aventura",
+      "plataformas": "PlayStation 3|Nintendo Wii U|PlayStation Vita|Nintendo 3DS|Windows Phone|PlayStation 4",
+      "sitioWeb": "https://terraria.org/"
+    },
+    {
+      "steam": "413150",
+      "item": "http://www.wikidata.org/entity/Q23013817",
+      "itemLabel": "Stardew Valley",
+      "fechaPublicacion": "2016-02-26T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q137650268^ConcernedApe LLC|http://www.wikidata.org/entity/Q44914560^Eric Barone",
+      "generos": "",
+      "plataformas": "PlayStation 3|ARM|Nintendo Wii U|Chrome OS|PlayStation Vita|Nintendo 3DS|máquina virtual Java|Windows Phone|PlayStation 4|Apple TV|Ouya|New Nintendo 3DS|Xbox Series X|S",
+      "sitioWeb": "https://www.stardewvalley.net/"
+    },
+    {
+      "steam": "1091500",
+      "item": "http://www.wikidata.org/entity/Q3182559",
+      "itemLabel": "Cyberpunk 2077",
+      "fechaPublicacion": "2020-12-10T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q1172164^CD Projekt RED",
+      "generos": "videojuego ciberpunk|videojuego de ciencia ficción|videojuego de rol de acción",
+      "plataformas": "PlayStation 4|Xbox Series X|S",
+      "sitioWeb": "https://www.cyberpunk.net"
+    },
+    {
+      "steam": "292030",
+      "item": "http://www.wikidata.org/entity/Q4267401",
+      "itemLabel": "The Witcher 3: Wild Hunt",
+      "fechaPublicacion": "2015-05-19T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q1172164^CD Projekt RED",
+      "generos": "videojuego de fantasía|videojuego de rol de acción",
+      "plataformas": "PlayStation 4|Xbox Series X|S",
+      "sitioWeb": "http://www.thewitcher.com"
+    },
+    {
+      "steam": "504230",
+      "item": "http://www.wikidata.org/entity/Q28451532",
+      "itemLabel": "Celeste",
+      "fechaPublicacion": "2018-01-25T00:00:00Z",
+      "generos": "videojuego de plataformas",
+      "plataformas": "PlayStation 4",
+      "sitioWeb": "https://www.celestegame.com"
+    },
+    {
+      "steam": "570",
+      "item": "http://www.wikidata.org/entity/Q771541",
+      "itemLabel": "Dota 2",
+      "fechaPublicacion": "2013-07-09T00:00:00Z",
+      "desarrolladores": "http://www.wikidata.org/entity/Q193559^Valve Corporation",
+      "generos": "multiplayer online battle arena|videojuego de acción|estrategia en tiempo real",
+      "plataformas": "",
+      "sitioWeb": "http://www.dota2.com"
+    }
+  ]
+}

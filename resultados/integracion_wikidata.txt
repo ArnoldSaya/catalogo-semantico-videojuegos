@@ -1,0 +1,43 @@
+=== Integración Wikidata (en vivo) ===
+Filas recibidas: 8 | triples generados: 91 | archivo: enlaces_wikidata.ttl
+- Celeste -> Q28451532 | año 2018 vs 2018 (OK) | dev:  (revisar) | plataformas Wikidata: PlayStation 4
+- Cyberpunk 2077 -> Q3182559 | año 2020 vs 2020 (OK) | dev: CD Projekt RED (OK) | plataformas Wikidata: PlayStation 4, S, Xbox Series X
+- Dota 2 -> Q771541 | año 2013 vs 2013 (OK) | dev: Valve Corporation (OK) | plataformas Wikidata: 
+- Half-Life 2 -> Q193581 | año 2004 vs 2004 (OK) | dev: Valve Corporation (OK) | plataformas Wikidata: PlayStation 3
+- Portal -> Q274897 | año 2007 vs 2007 (OK) | dev: Valve Corporation (OK) | plataformas Wikidata: PlayStation 3
+- Stardew Valley -> Q23013817 | año 2016 vs 2016 (OK) | dev: ConcernedApe LLC, Eric Barone (OK) | plataformas Wikidata: ARM, Apple TV, Chrome OS, New Nintendo 3DS, Nintendo 3DS, Nintendo Wii U, Ouya, PlayStation 3, PlayStation 4, PlayStation Vita, S, Windows Phone, Xbox Series X, máquina virtual Java
+- Terraria -> Q332697 | año 2011 vs 2011 (OK) | dev: 505 Games, Re-Logic, Engine Software (OK) | plataformas Wikidata: Nintendo 3DS, Nintendo Wii U, PlayStation 3, PlayStation 4, PlayStation Vita, Windows Phone
+- The Witcher 3: Wild Hunt -> Q4267401 | año 2015 vs 2015 (OK) | dev: CD Projekt RED (OK) | plataformas Wikidata: PlayStation 4, S, Xbox Series X
+Sin vincular (sin Steam App ID, no se enlaza por nombre): Elden Ring, Hades, Hollow Knight, Minecraft
+=== 07_integrada_wikidata.rq ===
+# Consulta 7 (integración): datos propios + datos de Wikidata sobre el grafo combinado.
+# Requiere haber ejecutado la integración (genera owl:sameAs y triples wdx:*).
+PREFIX ex:  <https://ejemplo.org/videojuegos#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wdx: <https://ejemplo.org/wikidata-importado#>
+SELECT ?titulo ?wikidata
+       (COUNT(DISTINCT ?platLocal) AS ?plataformasLocales)
+       (SAMPLE(?nPlatWd) AS ?plataformasWikidata)
+       (SAMPLE(?fechaOk) AS ?fechaCoincide)
+WHERE {
+  ?juego a ex:Videojuego ; ex:titulo ?titulo ; owl:sameAs ?wikidata ;
+         ex:disponibleEn ?platLocal .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/entity/"))
+  OPTIONAL { ?wikidata wdx:numeroPlataformas ?nPlatWd . }
+  OPTIONAL { ?juego ex:fechaLanzamiento ?fl . ?wikidata wdx:fechaPublicacion ?fw .
+             BIND(YEAR(?fl) = YEAR(?fw) AS ?fechaOk) }
+}
+GROUP BY ?titulo ?wikidata
+ORDER BY ?titulo
+--- Resultado ---
+titulo | wikidata | plataformasLocales | plataformasWikidata | fechaCoincide
+Celeste | http://www.wikidata.org/entity/Q28451532 | 4 | 1 | True
+Cyberpunk 2077 | http://www.wikidata.org/entity/Q3182559 | 4 | 3 | True
+Dota 2 | http://www.wikidata.org/entity/Q771541 | 1 | 0 | True
+Half-Life 2 | http://www.wikidata.org/entity/Q193581 | 1 | 1 | True
+Portal | http://www.wikidata.org/entity/Q274897 | 1 | 1 | True
+Portal 2 | http://www.wikidata.org/entity/Q279446 | 1 |  | 
+Stardew Valley | http://www.wikidata.org/entity/Q23013817 | 4 | 14 | True
+Terraria | http://www.wikidata.org/entity/Q332697 | 4 | 6 | True
+The Witcher 3: Wild Hunt | http://www.wikidata.org/entity/Q4267401 | 5 | 3 | True
+(9 filas)

@@ -1,0 +1,23 @@
+# Consulta externa (endpoint https://query.wikidata.org/sparql).
+# El marcador de VALUES se reemplaza en tiempo de ejecución por los Steam App ID del catálogo local, p. ej. "620" "570".
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?steam ?item ?itemLabel
+       (MIN(?fecha) AS ?fechaPublicacion)
+       (GROUP_CONCAT(DISTINCT CONCAT(STR(?dev), "^", ?devL); separator="|") AS ?desarrolladores)
+       (GROUP_CONCAT(DISTINCT ?genL; separator="|") AS ?generos)
+       (GROUP_CONCAT(DISTINCT ?platL; separator="|") AS ?plataformas)
+       (SAMPLE(?web) AS ?sitioWeb)
+WHERE {
+  VALUES ?steam { __VALUES__ }
+  ?item wdt:P1733 ?steam ;
+        rdfs:label ?itemLabel .
+  FILTER(LANG(?itemLabel) = "en")
+  OPTIONAL { ?item wdt:P577 ?fecha . }
+  OPTIONAL { ?item wdt:P178 ?dev . ?dev rdfs:label ?devL . FILTER(LANG(?devL) = "en") }
+  OPTIONAL { ?item wdt:P136 ?gen . ?gen rdfs:label ?genL . FILTER(LANG(?genL) = "es") }
+  OPTIONAL { ?item wdt:P400 ?plat . ?plat rdfs:label ?platL . FILTER(LANG(?platL) = "es") }
+  OPTIONAL { ?item wdt:P856 ?web . }
+}
+GROUP BY ?steam ?item ?itemLabel

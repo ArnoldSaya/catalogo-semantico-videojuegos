@@ -1,0 +1,9 @@
+# Consulta 3 (OPTIONAL): saga y precuela de cada juego, si existen
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+SELECT ?titulo ?saga ?precuela
+WHERE {
+  ?juego a ex:Videojuego ; ex:titulo ?titulo .
+  OPTIONAL { ?juego ex:formaParteDe/ex:nombre ?saga . }
+  OPTIONAL { ?juego ex:esSecuelaDe/ex:titulo ?precuela . }
+}
+ORDER BY ?saga ?titulo

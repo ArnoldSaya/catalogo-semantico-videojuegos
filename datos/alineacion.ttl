@@ -1,0 +1,34 @@
+@prefix ex:     <https://ejemplo.org/videojuegos#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd:     <http://www.wikidata.org/entity/> .
+@prefix wdt:    <http://www.wikidata.org/prop/direct/> .
+
+# ---------------- Alineación de clases ----------------
+# wd:Q7889 = "video game" en Wikidata; schema:VideoGame = videojuego en schema.org.
+# Ambas definen exactamente el mismo concepto que ex:Videojuego (software de juego interactivo).
+ex:Videojuego owl:equivalentClass wd:Q7889 , schema:VideoGame ;
+    rdfs:comment "Equivalencia justificada por definición, no por nombre: las tres clases describen obras de software jugables."@es .
+
+# ex:Empresa es más específica que schema:Organization (no toda organización hace videojuegos).
+ex:Empresa rdfs:subClassOf schema:Organization .
+
+# ---------------- Alineación de propiedades ----------------
+# Mismo significado de la relación en ambos vocabularios (verificado en la definición de cada propiedad de Wikidata).
+ex:desarrolladoPor  owl:equivalentProperty wdt:P178 .   # developer
+ex:publicadoPor     owl:equivalentProperty wdt:P123 .   # publisher
+ex:disponibleEn     owl:equivalentProperty wdt:P400 .   # platform
+ex:perteneceAGenero owl:equivalentProperty wdt:P136 .   # genre
+ex:fechaLanzamiento owl:equivalentProperty wdt:P577 .   # publication date
+ex:steamAppId       owl:equivalentProperty wdt:P1733 .  # Steam application ID
+ex:formaParteDe     owl:equivalentProperty wdt:P179 .   # part of the series
+
+# ex:titulo NO es equivalente a schema:name / rdfs:label: estos aplican a cualquier recurso.
+# Se declara como subpropiedad (relación más débil y semánticamente correcta).
+ex:titulo rdfs:subPropertyOf schema:name .
+
+# ---------------- Vinculación de individuos ----------------
+# Enlace verificado manualmente en https://www.wikidata.org/wiki/Q279446 (Portal 2, Valve, 2011).
+# El resto de enlaces owl:sameAs los genera la aplicación al consultar Wikidata por Steam App ID.
+ex:Portal2 owl:sameAs wd:Q279446 .

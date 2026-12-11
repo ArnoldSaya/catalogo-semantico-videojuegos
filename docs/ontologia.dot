@@ -1,0 +1,10 @@
+digraph O { rankdir=LR; bgcolor="white"; node [shape=box, style="rounded,filled", fillcolor="#E8EEF9", color="#2B57A6", fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+V [label="Videojuego\n─────────\ntitulo: string\nfechaLanzamiento: date\nmultijugador: boolean\nsteamAppId: string\ndescripcion: string", fillcolor="#FFF3D6", color="#C98A00"];
+E [label="Empresa\n─────────\nnombre, pais"]; D [label="Desarrollador"]; P [label="EmpresaEditora"];
+PL [label="Plataforma\n─────────\nnombre, fabricante"]; G [label="Genero\n─────────\nnombre"]; S [label="Saga\n─────────\nnombre"];
+WD [label="wd:Q7889 (Wikidata)\nschema:VideoGame", shape=ellipse, fillcolor="#E3F4E8", color="#2E8B57"];
+D -> E [label="subClassOf", style=dashed, arrowhead=onormal]; P -> E [label="subClassOf", style=dashed, arrowhead=onormal];
+V -> D [label="desarrolladoPor ≡ P178"]; V -> P [label="publicadoPor ≡ P123"]; V -> PL [label="disponibleEn ≡ P400"];
+V -> G [label="perteneceAGenero ≡ P136"]; V -> S [label="formaParteDe ≡ P179"]; V -> V [label="esSecuelaDe / similarA"];
+V -> WD [label="owl:equivalentClass", style=dotted, color="#2E8B57", dir=both];
+}

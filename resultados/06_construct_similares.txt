@@ -1,0 +1,30 @@
+=== 06_construct_similares.rq ===
+# Consulta 6 (CONSTRUCT): deriva un grafo de recomendación ex:similarA entre juegos del mismo género
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+CONSTRUCT { ?a ex:similarA ?b . }
+WHERE {
+  ?a a ex:Videojuego ; ex:perteneceAGenero ?g .
+  ?b a ex:Videojuego ; ex:perteneceAGenero ?g .
+  FILTER(?a != ?b)
+}
+--- Resultado ---
+Grafo construido con 10 triples:
+@prefix ns1: <https://ejemplo.org/videojuegos#> .
+
+ns1:Minecraft ns1:similarA ns1:Terraria .
+
+ns1:Portal1 ns1:similarA ns1:Portal2 .
+
+ns1:Portal2 ns1:similarA ns1:Portal1 .
+
+ns1:Terraria ns1:similarA ns1:Minecraft .
+
+ns1:Cyberpunk2077 ns1:similarA ns1:EldenRing,
+        ns1:Witcher3 .
+
+ns1:EldenRing ns1:similarA ns1:Cyberpunk2077,
+        ns1:Witcher3 .
+
+ns1:Witcher3 ns1:similarA ns1:Cyberpunk2077,
+        ns1:EldenRing .
+

@@ -1,0 +1,9 @@
+digraph R { rankdir=LR; node [fontname="Helvetica", fontsize=10]; edge [fontname="Helvetica", fontsize=9];
+p2 [label="ex:Portal2", shape=ellipse, style=filled, fillcolor="#FFF3D6"]; p1 [label="ex:Portal1", shape=ellipse];
+valve [label="ex:Valve", shape=ellipse]; pc [label="ex:PC", shape=ellipse]; puz [label="ex:Puzles", shape=ellipse]; saga [label="ex:Portal (Saga)", shape=ellipse];
+cls [label="ex:Videojuego", shape=ellipse, style=filled, fillcolor="#E8EEF9"]; wd [label="wd:Q279446", shape=ellipse, style=filled, fillcolor="#E3F4E8"];
+t [label="\"Portal 2\"", shape=box]; f [label="\"2011-04-19\"^^xsd:date", shape=box]; s [label="\"620\"", shape=box];
+p2 -> cls [label="rdf:type"]; p2 -> t [label="ex:titulo"]; p2 -> f [label="ex:fechaLanzamiento"]; p2 -> s [label="ex:steamAppId"];
+p2 -> valve [label="ex:desarrolladoPor"]; p2 -> pc [label="ex:disponibleEn"]; p2 -> puz [label="ex:perteneceAGenero"];
+p2 -> saga [label="ex:formaParteDe"]; p2 -> p1 [label="ex:esSecuelaDe"]; p2 -> wd [label="owl:sameAs", color="#2E8B57"];
+}

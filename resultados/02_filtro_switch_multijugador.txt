@@ -1,0 +1,21 @@
+=== 02_filtro_switch_multijugador.rq ===
+# Consulta 2 (FILTER): juegos multijugador disponibles en Nintendo Switch lanzados desde 2011
+PREFIX ex:  <https://ejemplo.org/videojuegos#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?titulo ?fecha ?genero
+WHERE {
+  ?juego a ex:Videojuego ;
+         ex:titulo ?titulo ;
+         ex:fechaLanzamiento ?fecha ;
+         ex:multijugador ?multi ;
+         ex:perteneceAGenero/ex:nombre ?genero ;
+         ex:disponibleEn ex:Switch .
+  FILTER(?multi = true && ?fecha >= "2011-01-01"^^xsd:date)
+}
+ORDER BY ?fecha
+--- Resultado ---
+titulo | fecha | genero
+Terraria | 2011-05-16 | Sandbox
+Minecraft | 2011-11-18 | Sandbox
+Stardew Valley | 2016-02-26 | Simulación
+(3 filas)

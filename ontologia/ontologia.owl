@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:ex="https://ejemplo.org/videojuegos#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#disponibleEn">
+    <rdfs:label xml:lang="es">disponible en</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P400"/>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Hades">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Hades</rdfs:label>
+    <ex:titulo>Hades</ex:titulo>
+    <ex:descripcion>Acción roguelike en el inframundo griego.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-09-17</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>1145360</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Supergiant">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Supergiant Games</rdfs:label>
+        <ex:nombre>Supergiant Games</ex:nombre>
+        <ex:pais>Estados Unidos</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Supergiant"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Roguelike">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Roguelike</rdfs:label>
+        <ex:nombre>Roguelike</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#PC">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+        <rdfs:label>PC</rdfs:label>
+        <ex:nombre>PC</ex:nombre>
+        <ex:fabricante>Varios</ex:fabricante>
+      </owl:NamedIndividual>
+    </ex:disponibleEn>
+    <ex:disponibleEn>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#PS4">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+        <rdfs:label>PlayStation 4</rdfs:label>
+        <ex:nombre>PlayStation 4</ex:nombre>
+        <ex:fabricante>Sony</ex:fabricante>
+      </owl:NamedIndividual>
+    </ex:disponibleEn>
+    <ex:disponibleEn>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#XboxOne">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+        <rdfs:label>Xbox One</rdfs:label>
+        <ex:nombre>Xbox One</ex:nombre>
+        <ex:fabricante>Microsoft</ex:fabricante>
+      </owl:NamedIndividual>
+    </ex:disponibleEn>
+    <ex:disponibleEn>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Switch">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+        <rdfs:label>Nintendo Switch</rdfs:label>
+        <ex:nombre>Nintendo Switch</ex:nombre>
+        <ex:fabricante>Nintendo</ex:fabricante>
+      </owl:NamedIndividual>
+    </ex:disponibleEn>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Celeste">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Celeste</rdfs:label>
+    <ex:titulo>Celeste</ex:titulo>
+    <ex:descripcion>Plataformas de precisión sobre escalar una montaña.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2018-01-25</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>504230</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#MaddyMakesGames">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Maddy Makes Games</rdfs:label>
+        <ex:nombre>Maddy Makes Games</ex:nombre>
+        <ex:pais>Canadá</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#MaddyMakesGames"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Plataformas">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Plataformas</rdfs:label>
+        <ex:nombre>Plataformas</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#HollowKnight">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Hollow Knight</rdfs:label>
+    <ex:titulo>Hollow Knight</ex:titulo>
+    <ex:descripcion>Exploración y acción en un reino subterráneo.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-02-24</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>367520</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#TeamCherry">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Team Cherry</rdfs:label>
+        <ex:nombre>Team Cherry</ex:nombre>
+        <ex:pais>Australia</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#TeamCherry"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Metroidvania">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Metroidvania</rdfs:label>
+        <ex:nombre>Metroidvania</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#StardewValley">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Stardew Valley</rdfs:label>
+    <ex:titulo>Stardew Valley</ex:titulo>
+    <ex:descripcion>Simulación de vida en una granja.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2016-02-26</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:steamAppId>413150</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#ConcernedApe">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>ConcernedApe</rdfs:label>
+        <ex:nombre>ConcernedApe</ex:nombre>
+        <ex:pais>Estados Unidos</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#ConcernedApe"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Simulacion">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Simulación</rdfs:label>
+        <ex:nombre>Simulación</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#titulo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="es">título</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/name"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#EldenRing">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Elden Ring</rdfs:label>
+    <ex:titulo>Elden Ring</ex:titulo>
+    <ex:descripcion>Rol de acción en mundo abierto.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-02-25</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:steamAppId>1245620</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#FromSoftware">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdfs:label>FromSoftware</rdfs:label>
+        <ex:nombre>FromSoftware</ex:nombre>
+        <ex:pais>Japón</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#BandaiNamco">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Bandai Namco Entertainment</rdfs:label>
+        <ex:nombre>Bandai Namco Entertainment</ex:nombre>
+        <ex:pais>Japón</ex:pais>
+      </owl:NamedIndividual>
+    </ex:publicadoPor>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#RPG">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>RPG</rdfs:label>
+        <ex:nombre>RPG</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#PS5">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+        <rdfs:label>PlayStation 5</rdfs:label>
+        <ex:nombre>PlayStation 5</ex:nombre>
+        <ex:fabricante>Sony</ex:fabricante>
+      </owl:NamedIndividual>
+    </ex:disponibleEn>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Dota2">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Dota 2</rdfs:label>
+    <ex:titulo>Dota 2</ex:titulo>
+    <ex:descripcion>Juego competitivo por equipos de cinco jugadores.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-07-09</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:steamAppId>570</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Valve">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Valve</rdfs:label>
+        <ex:nombre>Valve</ex:nombre>
+        <ex:pais>Estados Unidos</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#MOBA">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>MOBA</rdfs:label>
+        <ex:nombre>MOBA</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#esSecuelaDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:label xml:lang="es">es secuela de</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#HalfLife2">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Half-Life 2</rdfs:label>
+    <ex:titulo>Half-Life 2</ex:titulo>
+    <ex:descripcion>Disparos en primera persona con física interactiva.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2004-11-16</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>220</ex:steamAppId>
+    <ex:desarrolladoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Shooter">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Disparos en primera persona</rdfs:label>
+        <ex:nombre>Disparos en primera persona</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:formaParteDe>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#HalfLife">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Saga"/>
+        <rdfs:label>Half-Life</rdfs:label>
+        <ex:nombre>Half-Life</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:formaParteDe>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Cyberpunk2077">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Cyberpunk 2077</rdfs:label>
+    <ex:titulo>Cyberpunk 2077</ex:titulo>
+    <ex:descripcion>Rol de acción en una ciudad futurista.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-12-10</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>1091500</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#CDProjektRed">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdfs:label>CD Projekt Red</rdfs:label>
+        <ex:nombre>CD Projekt Red</ex:nombre>
+        <ex:pais>Polonia</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#CDProjekt">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>CD Projekt</rdfs:label>
+        <ex:nombre>CD Projekt</ex:nombre>
+        <ex:pais>Polonia</ex:pais>
+      </owl:NamedIndividual>
+    </ex:publicadoPor>
+    <ex:perteneceAGenero rdf:resource="https://ejemplo.org/videojuegos#RPG"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS5"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://ejemplo.org/videojuegos">
+    <rdfs:label xml:lang="es">Catálogo semántico de videojuegos</rdfs:label>
+    <rdfs:comment xml:lang="es">Ontología para describir videojuegos, sus empresas, plataformas, géneros y sagas, e integrarlos con Wikidata.</rdfs:comment>
+    <owl:versionInfo>3.0 - Examen final</owl:versionInfo>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dcterms:created>
+  </owl:Ontology>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#steamAppId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="es">Steam App ID</rdfs:label>
+    <rdfs:comment xml:lang="es">Identificador del juego en la tienda Steam. Se usa como clave para vincular con Wikidata (P1733).</rdfs:comment>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P1733"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Minecraft">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Minecraft</rdfs:label>
+    <ex:titulo>Minecraft</ex:titulo>
+    <ex:descripcion>Exploración, supervivencia y construcción con bloques.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2011-11-18</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Mojang">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Mojang Studios</rdfs:label>
+        <ex:nombre>Mojang Studios</ex:nombre>
+        <ex:pais>Suecia</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Mojang"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Sandbox">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Sandbox</rdfs:label>
+        <ex:nombre>Sandbox</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Witcher3">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>The Witcher 3: Wild Hunt</rdfs:label>
+    <ex:titulo>The Witcher 3: Wild Hunt</ex:titulo>
+    <ex:descripcion>Aventura de rol en mundo abierto.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-19</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+    <ex:steamAppId>292030</ex:steamAppId>
+    <ex:desarrolladoPor rdf:resource="https://ejemplo.org/videojuegos#CDProjektRed"/>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#CDProjekt"/>
+    <ex:perteneceAGenero rdf:resource="https://ejemplo.org/videojuegos#RPG"/>
+    <ex:formaParteDe>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#TheWitcher">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Saga"/>
+        <rdfs:label>The Witcher</rdfs:label>
+        <ex:nombre>The Witcher</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:formaParteDe>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS5"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#desarrolladoPor">
+    <rdfs:label xml:lang="es">desarrollado por</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P178"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#fabricante">
+    <rdfs:label xml:lang="es">fabricante</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Plataforma"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Terraria">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Terraria</rdfs:label>
+    <ex:titulo>Terraria</ex:titulo>
+    <ex:descripcion>Aventura sandbox en 2D con exploración y combate.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2011-05-16</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:steamAppId>105600</ex:steamAppId>
+    <ex:desarrolladoPor>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#ReLogic">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Desarrollador"/>
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+        <rdfs:label>Re-Logic</rdfs:label>
+        <ex:nombre>Re-Logic</ex:nombre>
+        <ex:pais>Estados Unidos</ex:pais>
+      </owl:NamedIndividual>
+    </ex:desarrolladoPor>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#ReLogic"/>
+    <ex:perteneceAGenero rdf:resource="https://ejemplo.org/videojuegos#Sandbox"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PS4"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#XboxOne"/>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#Switch"/>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#fechaLanzamiento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="es">fecha de lanzamiento</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P577"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#pais">
+    <rdfs:label xml:lang="es">país</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Empresa"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Portal2">
+    <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:label>Portal 2</rdfs:label>
+    <ex:titulo>Portal 2</ex:titulo>
+    <ex:descripcion>Puzles con portales y campaña cooperativa.</ex:descripcion>
+    <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2011-04-19</ex:fechaLanzamiento>
+    <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ex:multijugador>
+    <ex:steamAppId>620</ex:steamAppId>
+    <ex:desarrolladoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+    <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+    <ex:perteneceAGenero>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Puzles">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+        <rdfs:label>Puzles</rdfs:label>
+        <ex:nombre>Puzles</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:perteneceAGenero>
+    <ex:formaParteDe>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Portal">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Saga"/>
+        <rdfs:label>Portal</rdfs:label>
+        <ex:nombre>Portal</ex:nombre>
+      </owl:NamedIndividual>
+    </ex:formaParteDe>
+    <ex:esSecuelaDe>
+      <owl:NamedIndividual rdf:about="https://ejemplo.org/videojuegos#Portal1">
+        <rdf:type rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+        <rdfs:label>Portal</rdfs:label>
+        <ex:titulo>Portal</ex:titulo>
+        <ex:descripcion>Puzles en primera persona con un arma de portales.</ex:descripcion>
+        <ex:fechaLanzamiento rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2007-10-10</ex:fechaLanzamiento>
+        <ex:multijugador rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ex:multijugador>
+        <ex:steamAppId>400</ex:steamAppId>
+        <ex:desarrolladoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+        <ex:publicadoPor rdf:resource="https://ejemplo.org/videojuegos#Valve"/>
+        <ex:perteneceAGenero rdf:resource="https://ejemplo.org/videojuegos#Puzles"/>
+        <ex:formaParteDe rdf:resource="https://ejemplo.org/videojuegos#Portal"/>
+        <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+      </owl:NamedIndividual>
+    </ex:esSecuelaDe>
+    <ex:disponibleEn rdf:resource="https://ejemplo.org/videojuegos#PC"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q279446"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#publicadoPor">
+    <rdfs:label xml:lang="es">publicado por</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#EmpresaEditora"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P123"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#nombre">
+    <rdfs:label xml:lang="es">nombre</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#multijugador">
+    <rdfs:label xml:lang="es">multijugador</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://ejemplo.org/videojuegos#descripcion">
+    <rdfs:label xml:lang="es">descripción</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#perteneceAGenero">
+    <rdfs:label xml:lang="es">pertenece a género</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Genero"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P136"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#similarA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:label xml:lang="es">similar a</rdfs:label>
+    <rdfs:comment xml:lang="es">Relación derivada mediante CONSTRUCT: dos videojuegos comparten género.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+  </owl:ObjectProperty>
+  <owl:AllDisjointClasses rdf:nodeID="n597d9e6635e842dbb26c3980324704cab1">
+    <owl:members rdf:parseType="Collection">
+      <rdf:Description rdf:about="https://ejemplo.org/videojuegos#Videojuego"/>
+      <rdf:Description rdf:about="https://ejemplo.org/videojuegos#Empresa"/>
+      <rdf:Description rdf:about="https://ejemplo.org/videojuegos#Plataforma"/>
+      <rdf:Description rdf:about="https://ejemplo.org/videojuegos#Genero"/>
+      <rdf:Description rdf:about="https://ejemplo.org/videojuegos#Saga"/>
+    </owl:members>
+  </owl:AllDisjointClasses>
+  <owl:ObjectProperty rdf:about="https://ejemplo.org/videojuegos#formaParteDe">
+    <rdfs:label xml:lang="es">forma parte de</rdfs:label>
+    <rdfs:domain rdf:resource="https://ejemplo.org/videojuegos#Videojuego"/>
+    <rdfs:range rdf:resource="https://ejemplo.org/videojuegos#Saga"/>
+    <owl:equivalentProperty rdf:resource="http://www.wikidata.org/prop/direct/P179"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Plataforma">
+    <rdfs:label xml:lang="es">Plataforma</rdfs:label>
+    <rdfs:comment xml:lang="es">Sistema de hardware o software donde se ejecuta el videojuego.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Genero">
+    <rdfs:label xml:lang="es">Género</rdfs:label>
+    <rdfs:comment xml:lang="es">Categoría que agrupa videojuegos por su mecánica principal.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Videojuego">
+    <rdfs:label xml:lang="es">Videojuego</rdfs:label>
+    <rdfs:comment xml:lang="es">Obra de software interactiva publicada para una o más plataformas.</rdfs:comment>
+    <rdfs:comment xml:lang="es">Equivalencia justificada por definición, no por nombre: las tres clases describen obras de software jugables.</rdfs:comment>
+    <owl:equivalentClass rdf:resource="http://www.wikidata.org/entity/Q7889"/>
+    <owl:equivalentClass rdf:resource="https://schema.org/VideoGame"/>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Saga">
+    <rdfs:label xml:lang="es">Saga</rdfs:label>
+    <rdfs:comment xml:lang="es">Serie de videojuegos que comparten universo o franquicia.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Empresa">
+    <rdfs:label xml:lang="es">Empresa</rdfs:label>
+    <rdfs:comment xml:lang="es">Organización que participa en la creación o distribución de videojuegos.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Organization"/>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#EmpresaEditora">
+    <rdfs:subClassOf rdf:resource="https://ejemplo.org/videojuegos#Empresa"/>
+    <rdfs:label xml:lang="es">Empresa editora</rdfs:label>
+    <rdfs:comment xml:lang="es">Empresa que publica, financia o distribuye el videojuego.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://ejemplo.org/videojuegos#Desarrollador">
+    <rdfs:subClassOf rdf:resource="https://ejemplo.org/videojuegos#Empresa"/>
+    <rdfs:label xml:lang="es">Desarrollador</rdfs:label>
+    <rdfs:comment xml:lang="es">Empresa o estudio que programa y diseña el videojuego.</rdfs:comment>
+  </owl:Class>
+</rdf:RDF>

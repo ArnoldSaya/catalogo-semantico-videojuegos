@@ -1,0 +1,32 @@
+=== 01_catalogo_select.rq ===
+# Consulta 1 (SELECT + GROUP_CONCAT): catálogo completo con desarrollador, género y plataformas
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+SELECT ?titulo ?desarrollador ?genero ?anio
+       (GROUP_CONCAT(DISTINCT ?plataforma; separator=", ") AS ?plataformas)
+WHERE {
+  ?juego a ex:Videojuego ;
+         ex:titulo ?titulo ;
+         ex:fechaLanzamiento ?fecha ;
+         ex:desarrolladoPor/ex:nombre ?desarrollador ;
+         ex:perteneceAGenero/ex:nombre ?genero ;
+         ex:disponibleEn/ex:nombre ?plataforma .
+  BIND(YEAR(?fecha) AS ?anio)
+}
+GROUP BY ?titulo ?desarrollador ?genero ?anio
+ORDER BY ?anio
+--- Resultado ---
+titulo | desarrollador | genero | anio | plataformas
+Half-Life 2 | Valve | Disparos en primera persona | 2004 | PC
+Portal | Valve | Puzles | 2007 | PC
+Minecraft | Mojang Studios | Sandbox | 2011 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Portal 2 | Valve | Puzles | 2011 | PC
+Terraria | Re-Logic | Sandbox | 2011 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Dota 2 | Valve | MOBA | 2013 | PC
+The Witcher 3: Wild Hunt | CD Projekt Red | RPG | 2015 | PC, PlayStation 4, PlayStation 5, Xbox One, Nintendo Switch
+Stardew Valley | ConcernedApe | Simulación | 2016 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Hollow Knight | Team Cherry | Metroidvania | 2017 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Celeste | Maddy Makes Games | Plataformas | 2018 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Cyberpunk 2077 | CD Projekt Red | RPG | 2020 | PC, PlayStation 4, PlayStation 5, Xbox One
+Hades | Supergiant Games | Roguelike | 2020 | PC, PlayStation 4, Xbox One, Nintendo Switch
+Elden Ring | FromSoftware | RPG | 2022 | PC, PlayStation 4, PlayStation 5, Xbox One
+(13 filas)

@@ -1,0 +1,24 @@
+=== 04_agregacion_genero.rq ===
+# Consulta 4 (GROUP BY + COUNT + HAVING): géneros con número de juegos y plataformas cubiertas
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+SELECT ?genero (COUNT(DISTINCT ?juego) AS ?juegos) (COUNT(DISTINCT ?plataforma) AS ?plataformas)
+WHERE {
+  ?juego a ex:Videojuego ;
+         ex:perteneceAGenero/ex:nombre ?genero ;
+         ex:disponibleEn ?plataforma .
+}
+GROUP BY ?genero
+HAVING (COUNT(DISTINCT ?juego) >= 1)
+ORDER BY DESC(?juegos) ?genero
+--- Resultado ---
+genero | juegos | plataformas
+RPG | 3 | 5
+Puzles | 2 | 1
+Sandbox | 2 | 4
+Disparos en primera persona | 1 | 1
+MOBA | 1 | 1
+Metroidvania | 1 | 4
+Plataformas | 1 | 4
+Roguelike | 1 | 4
+Simulación | 1 | 4
+(9 filas)

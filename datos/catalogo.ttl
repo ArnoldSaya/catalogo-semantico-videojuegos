@@ -1,0 +1,259 @@
+@prefix ex:   <https://ejemplo.org/videojuegos#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+#################################################################
+#  Ontología: Catálogo semántico de videojuegos (versión final)
+#################################################################
+
+<https://ejemplo.org/videojuegos> a owl:Ontology ;
+    rdfs:label "Catálogo semántico de videojuegos"@es ;
+    rdfs:comment "Ontología para describir videojuegos, sus empresas, plataformas, géneros y sagas, e integrarlos con Wikidata."@es ;
+    owl:versionInfo "3.0 - Examen final" ;
+    dcterms:created "2026-12-10"^^xsd:date .
+
+######################## Clases ########################
+
+ex:Videojuego a owl:Class ;
+    rdfs:label "Videojuego"@es ;
+    rdfs:comment "Obra de software interactiva publicada para una o más plataformas."@es .
+
+ex:Empresa a owl:Class ;
+    rdfs:label "Empresa"@es ;
+    rdfs:comment "Organización que participa en la creación o distribución de videojuegos."@es .
+
+ex:Desarrollador a owl:Class ;
+    rdfs:subClassOf ex:Empresa ;
+    rdfs:label "Desarrollador"@es ;
+    rdfs:comment "Empresa o estudio que programa y diseña el videojuego."@es .
+
+ex:EmpresaEditora a owl:Class ;
+    rdfs:subClassOf ex:Empresa ;
+    rdfs:label "Empresa editora"@es ;
+    rdfs:comment "Empresa que publica, financia o distribuye el videojuego."@es .
+
+ex:Plataforma a owl:Class ;
+    rdfs:label "Plataforma"@es ;
+    rdfs:comment "Sistema de hardware o software donde se ejecuta el videojuego."@es .
+
+ex:Genero a owl:Class ;
+    rdfs:label "Género"@es ;
+    rdfs:comment "Categoría que agrupa videojuegos por su mecánica principal."@es .
+
+ex:Saga a owl:Class ;
+    rdfs:label "Saga"@es ;
+    rdfs:comment "Serie de videojuegos que comparten universo o franquicia."@es .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:Videojuego ex:Empresa ex:Plataforma ex:Genero ex:Saga ) .
+
+######################## Propiedades de objeto ########################
+
+ex:desarrolladoPor a owl:ObjectProperty ;
+    rdfs:label "desarrollado por"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Desarrollador .
+
+ex:publicadoPor a owl:ObjectProperty ;
+    rdfs:label "publicado por"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:EmpresaEditora .
+
+ex:disponibleEn a owl:ObjectProperty ;
+    rdfs:label "disponible en"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Plataforma .
+
+ex:perteneceAGenero a owl:ObjectProperty ;
+    rdfs:label "pertenece a género"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Genero .
+
+ex:formaParteDe a owl:ObjectProperty ;
+    rdfs:label "forma parte de"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Saga .
+
+ex:esSecuelaDe a owl:ObjectProperty , owl:AsymmetricProperty , owl:IrreflexiveProperty ;
+    rdfs:label "es secuela de"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Videojuego .
+
+ex:similarA a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "similar a"@es ;
+    rdfs:comment "Relación derivada mediante CONSTRUCT: dos videojuegos comparten género."@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range ex:Videojuego .
+
+######################## Propiedades de datos ########################
+
+ex:titulo a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "título"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range xsd:string .
+
+ex:descripcion a owl:DatatypeProperty ;
+    rdfs:label "descripción"@es ; rdfs:range xsd:string .
+
+ex:fechaLanzamiento a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "fecha de lanzamiento"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range xsd:date .
+
+ex:multijugador a owl:DatatypeProperty ;
+    rdfs:label "multijugador"@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range xsd:boolean .
+
+ex:steamAppId a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "Steam App ID"@es ;
+    rdfs:comment "Identificador del juego en la tienda Steam. Se usa como clave para vincular con Wikidata (P1733)."@es ;
+    rdfs:domain ex:Videojuego ; rdfs:range xsd:string .
+
+ex:nombre a owl:DatatypeProperty ;
+    rdfs:label "nombre"@es ; rdfs:range xsd:string .
+
+ex:pais a owl:DatatypeProperty ;
+    rdfs:label "país"@es ;
+    rdfs:domain ex:Empresa ; rdfs:range xsd:string .
+
+ex:fabricante a owl:DatatypeProperty ;
+    rdfs:label "fabricante"@es ;
+    rdfs:domain ex:Plataforma ; rdfs:range xsd:string .
+
+######################## Individuos: plataformas ########################
+
+ex:PC a owl:NamedIndividual , ex:Plataforma ; rdfs:label "PC" ; ex:nombre "PC" ; ex:fabricante "Varios" .
+ex:PS4 a owl:NamedIndividual , ex:Plataforma ; rdfs:label "PlayStation 4" ; ex:nombre "PlayStation 4" ; ex:fabricante "Sony" .
+ex:PS5 a owl:NamedIndividual , ex:Plataforma ; rdfs:label "PlayStation 5" ; ex:nombre "PlayStation 5" ; ex:fabricante "Sony" .
+ex:XboxOne a owl:NamedIndividual , ex:Plataforma ; rdfs:label "Xbox One" ; ex:nombre "Xbox One" ; ex:fabricante "Microsoft" .
+ex:Switch a owl:NamedIndividual , ex:Plataforma ; rdfs:label "Nintendo Switch" ; ex:nombre "Nintendo Switch" ; ex:fabricante "Nintendo" .
+
+######################## Individuos: géneros ########################
+
+ex:MOBA a owl:NamedIndividual , ex:Genero ; rdfs:label "MOBA" ; ex:nombre "MOBA" .
+ex:Sandbox a owl:NamedIndividual , ex:Genero ; rdfs:label "Sandbox" ; ex:nombre "Sandbox" .
+ex:Puzles a owl:NamedIndividual , ex:Genero ; rdfs:label "Puzles" ; ex:nombre "Puzles" .
+ex:Simulacion a owl:NamedIndividual , ex:Genero ; rdfs:label "Simulación" ; ex:nombre "Simulación" .
+ex:RPG a owl:NamedIndividual , ex:Genero ; rdfs:label "RPG" ; ex:nombre "RPG" .
+ex:Shooter a owl:NamedIndividual , ex:Genero ; rdfs:label "Disparos en primera persona" ; ex:nombre "Disparos en primera persona" .
+ex:Metroidvania a owl:NamedIndividual , ex:Genero ; rdfs:label "Metroidvania" ; ex:nombre "Metroidvania" .
+ex:Plataformas a owl:NamedIndividual , ex:Genero ; rdfs:label "Plataformas" ; ex:nombre "Plataformas" .
+ex:Roguelike a owl:NamedIndividual , ex:Genero ; rdfs:label "Roguelike" ; ex:nombre "Roguelike" .
+
+######################## Individuos: sagas ########################
+
+ex:Portal a owl:NamedIndividual , ex:Saga ; rdfs:label "Portal" ; ex:nombre "Portal" .
+ex:TheWitcher a owl:NamedIndividual , ex:Saga ; rdfs:label "The Witcher" ; ex:nombre "The Witcher" .
+ex:HalfLife a owl:NamedIndividual , ex:Saga ; rdfs:label "Half-Life" ; ex:nombre "Half-Life" .
+
+######################## Individuos: empresas ########################
+# Una misma empresa puede ser Desarrollador y EmpresaEditora a la vez
+# (se corrige el avance 2, que duplicaba individuos y los unía con owl:sameAs).
+
+ex:Valve a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Valve" ; ex:nombre "Valve" ; ex:pais "Estados Unidos" .
+ex:Mojang a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Mojang Studios" ; ex:nombre "Mojang Studios" ; ex:pais "Suecia" .
+ex:ConcernedApe a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "ConcernedApe" ; ex:nombre "ConcernedApe" ; ex:pais "Estados Unidos" .
+ex:CDProjektRed a owl:NamedIndividual , ex:Desarrollador ; rdfs:label "CD Projekt Red" ; ex:nombre "CD Projekt Red" ; ex:pais "Polonia" .
+ex:CDProjekt a owl:NamedIndividual , ex:EmpresaEditora ; rdfs:label "CD Projekt" ; ex:nombre "CD Projekt" ; ex:pais "Polonia" .
+ex:TeamCherry a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Team Cherry" ; ex:nombre "Team Cherry" ; ex:pais "Australia" .
+ex:MaddyMakesGames a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Maddy Makes Games" ; ex:nombre "Maddy Makes Games" ; ex:pais "Canadá" .
+ex:ReLogic a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Re-Logic" ; ex:nombre "Re-Logic" ; ex:pais "Estados Unidos" .
+ex:FromSoftware a owl:NamedIndividual , ex:Desarrollador ; rdfs:label "FromSoftware" ; ex:nombre "FromSoftware" ; ex:pais "Japón" .
+ex:BandaiNamco a owl:NamedIndividual , ex:EmpresaEditora ; rdfs:label "Bandai Namco Entertainment" ; ex:nombre "Bandai Namco Entertainment" ; ex:pais "Japón" .
+ex:Supergiant a owl:NamedIndividual , ex:Desarrollador , ex:EmpresaEditora ; rdfs:label "Supergiant Games" ; ex:nombre "Supergiant Games" ; ex:pais "Estados Unidos" .
+
+######################## Individuos: videojuegos ########################
+
+ex:Dota2 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Dota 2" ; ex:titulo "Dota 2" ;
+    ex:descripcion "Juego competitivo por equipos de cinco jugadores." ;
+    ex:fechaLanzamiento "2013-07-09"^^xsd:date ; ex:multijugador true ; ex:steamAppId "570" ;
+    ex:desarrolladoPor ex:Valve ; ex:publicadoPor ex:Valve ;
+    ex:perteneceAGenero ex:MOBA ; ex:disponibleEn ex:PC .
+
+ex:Minecraft a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Minecraft" ; ex:titulo "Minecraft" ;
+    ex:descripcion "Exploración, supervivencia y construcción con bloques." ;
+    ex:fechaLanzamiento "2011-11-18"^^xsd:date ; ex:multijugador true ;
+    ex:desarrolladoPor ex:Mojang ; ex:publicadoPor ex:Mojang ;
+    ex:perteneceAGenero ex:Sandbox ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .
+
+ex:Portal1 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Portal" ; ex:titulo "Portal" ;
+    ex:descripcion "Puzles en primera persona con un arma de portales." ;
+    ex:fechaLanzamiento "2007-10-10"^^xsd:date ; ex:multijugador false ; ex:steamAppId "400" ;
+    ex:desarrolladoPor ex:Valve ; ex:publicadoPor ex:Valve ;
+    ex:perteneceAGenero ex:Puzles ; ex:formaParteDe ex:Portal ; ex:disponibleEn ex:PC .
+
+ex:Portal2 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Portal 2" ; ex:titulo "Portal 2" ;
+    ex:descripcion "Puzles con portales y campaña cooperativa." ;
+    ex:fechaLanzamiento "2011-04-19"^^xsd:date ; ex:multijugador true ; ex:steamAppId "620" ;
+    ex:desarrolladoPor ex:Valve ; ex:publicadoPor ex:Valve ;
+    ex:perteneceAGenero ex:Puzles ; ex:formaParteDe ex:Portal ; ex:esSecuelaDe ex:Portal1 ;
+    ex:disponibleEn ex:PC .
+
+ex:HalfLife2 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Half-Life 2" ; ex:titulo "Half-Life 2" ;
+    ex:descripcion "Disparos en primera persona con física interactiva." ;
+    ex:fechaLanzamiento "2004-11-16"^^xsd:date ; ex:multijugador false ; ex:steamAppId "220" ;
+    ex:desarrolladoPor ex:Valve ; ex:publicadoPor ex:Valve ;
+    ex:perteneceAGenero ex:Shooter ; ex:formaParteDe ex:HalfLife ; ex:disponibleEn ex:PC .
+
+ex:StardewValley a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Stardew Valley" ; ex:titulo "Stardew Valley" ;
+    ex:descripcion "Simulación de vida en una granja." ;
+    ex:fechaLanzamiento "2016-02-26"^^xsd:date ; ex:multijugador true ; ex:steamAppId "413150" ;
+    ex:desarrolladoPor ex:ConcernedApe ; ex:publicadoPor ex:ConcernedApe ;
+    ex:perteneceAGenero ex:Simulacion ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .
+
+ex:Witcher3 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "The Witcher 3: Wild Hunt" ; ex:titulo "The Witcher 3: Wild Hunt" ;
+    ex:descripcion "Aventura de rol en mundo abierto." ;
+    ex:fechaLanzamiento "2015-05-19"^^xsd:date ; ex:multijugador false ; ex:steamAppId "292030" ;
+    ex:desarrolladoPor ex:CDProjektRed ; ex:publicadoPor ex:CDProjekt ;
+    ex:perteneceAGenero ex:RPG ; ex:formaParteDe ex:TheWitcher ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:PS5 , ex:XboxOne , ex:Switch .
+
+ex:Cyberpunk2077 a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Cyberpunk 2077" ; ex:titulo "Cyberpunk 2077" ;
+    ex:descripcion "Rol de acción en una ciudad futurista." ;
+    ex:fechaLanzamiento "2020-12-10"^^xsd:date ; ex:multijugador false ; ex:steamAppId "1091500" ;
+    ex:desarrolladoPor ex:CDProjektRed ; ex:publicadoPor ex:CDProjekt ;
+    ex:perteneceAGenero ex:RPG ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:PS5 , ex:XboxOne .
+
+ex:HollowKnight a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Hollow Knight" ; ex:titulo "Hollow Knight" ;
+    ex:descripcion "Exploración y acción en un reino subterráneo." ;
+    ex:fechaLanzamiento "2017-02-24"^^xsd:date ; ex:multijugador false ; ex:steamAppId "367520" ;
+    ex:desarrolladoPor ex:TeamCherry ; ex:publicadoPor ex:TeamCherry ;
+    ex:perteneceAGenero ex:Metroidvania ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .
+
+ex:Celeste a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Celeste" ; ex:titulo "Celeste" ;
+    ex:descripcion "Plataformas de precisión sobre escalar una montaña." ;
+    ex:fechaLanzamiento "2018-01-25"^^xsd:date ; ex:multijugador false ; ex:steamAppId "504230" ;
+    ex:desarrolladoPor ex:MaddyMakesGames ; ex:publicadoPor ex:MaddyMakesGames ;
+    ex:perteneceAGenero ex:Plataformas ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .
+
+ex:Terraria a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Terraria" ; ex:titulo "Terraria" ;
+    ex:descripcion "Aventura sandbox en 2D con exploración y combate." ;
+    ex:fechaLanzamiento "2011-05-16"^^xsd:date ; ex:multijugador true ; ex:steamAppId "105600" ;
+    ex:desarrolladoPor ex:ReLogic ; ex:publicadoPor ex:ReLogic ;
+    ex:perteneceAGenero ex:Sandbox ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .
+
+ex:EldenRing a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Elden Ring" ; ex:titulo "Elden Ring" ;
+    ex:descripcion "Rol de acción en mundo abierto." ;
+    ex:fechaLanzamiento "2022-02-25"^^xsd:date ; ex:multijugador true ; ex:steamAppId "1245620" ;
+    ex:desarrolladoPor ex:FromSoftware ; ex:publicadoPor ex:BandaiNamco ;
+    ex:perteneceAGenero ex:RPG ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:PS5 , ex:XboxOne .
+
+ex:Hades a owl:NamedIndividual , ex:Videojuego ;
+    rdfs:label "Hades" ; ex:titulo "Hades" ;
+    ex:descripcion "Acción roguelike en el inframundo griego." ;
+    ex:fechaLanzamiento "2020-09-17"^^xsd:date ; ex:multijugador false ; ex:steamAppId "1145360" ;
+    ex:desarrolladoPor ex:Supergiant ; ex:publicadoPor ex:Supergiant ;
+    ex:perteneceAGenero ex:Roguelike ;
+    ex:disponibleEn ex:PC , ex:PS4 , ex:XboxOne , ex:Switch .

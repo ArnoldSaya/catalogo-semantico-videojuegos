@@ -1,0 +1,10 @@
+=== 05_ask_valve_ps5.rq ===
+# Consulta 5 (ASK): ¿existe algún juego desarrollado por Valve disponible en PlayStation 5?
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+ASK {
+  ?juego a ex:Videojuego ;
+         ex:desarrolladoPor ex:Valve ;
+         ex:disponibleEn ex:PS5 .
+}
+--- Resultado ---
+ASK -> False

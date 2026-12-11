@@ -1,0 +1,11 @@
+# Consulta 4 (GROUP BY + COUNT + HAVING): géneros con número de juegos y plataformas cubiertas
+PREFIX ex: <https://ejemplo.org/videojuegos#>
+SELECT ?genero (COUNT(DISTINCT ?juego) AS ?juegos) (COUNT(DISTINCT ?plataforma) AS ?plataformas)
+WHERE {
+  ?juego a ex:Videojuego ;
+         ex:perteneceAGenero/ex:nombre ?genero ;
+         ex:disponibleEn ?plataforma .
+}
+GROUP BY ?genero
+HAVING (COUNT(DISTINCT ?juego) >= 1)
+ORDER BY DESC(?juegos) ?genero
